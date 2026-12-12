@@ -1,0 +1,5 @@
+# CodeRabbit config for bounty org-B test repo
+reviews:
+  profile: chill
+  auto_review:
+    enabled: true
